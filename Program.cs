@@ -148,6 +148,8 @@ Console.WriteLine($"Seu valor original é = {valor}");
 // 3 - Multiplicar
 // 4 - Sair
 
+int numero1 = 0;
+int numero2 = 0;
 
 bool aceso = true;
 while (aceso)
@@ -155,23 +157,32 @@ while (aceso)
     funcoes.Menu();
     string resposta = Console.ReadLine()!;
 
-    Console.WriteLine("Digite o primeiro número");
-    int numero1 = int.Parse(Console.ReadLine()!);
-
-    Console.WriteLine("Digite o primeiro número");
-    int numero2 = int.Parse(Console.ReadLine()!);
-
     switch (resposta)
     {
         case "1":
+        Console.WriteLine("Digite o primeiro número");
+        numero1 = int.Parse(Console.ReadLine()!);
+
+        Console.WriteLine("Digite o primeiro número");
+        numero2 = int.Parse(Console.ReadLine()!);
         Console.WriteLine($"Resultado = {funcoes.Somar(numero1, numero2)}");
         break;
         
         case "2":
+        Console.WriteLine("Digite o primeiro número");
+        numero1 = int.Parse(Console.ReadLine()!);
+
+        Console.WriteLine("Digite o primeiro número");
+        numero2 = int.Parse(Console.ReadLine()!);
         Console.WriteLine($"Resultado = {funcoes.Subtrair(numero1, numero2)}");
         break;
 
         case "3":
+        Console.WriteLine("Digite o primeiro número");
+        numero1 = int.Parse(Console.ReadLine()!);
+
+        Console.WriteLine("Digite o primeiro número");
+        numero2 = int.Parse(Console.ReadLine()!);
         Console.WriteLine($"Resultado = {funcoes.Multiplicar(numero1, numero2)}");
         break;
 
@@ -186,6 +197,7 @@ while (aceso)
     
     
 }
+
 
 
 
