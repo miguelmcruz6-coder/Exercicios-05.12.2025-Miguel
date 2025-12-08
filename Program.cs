@@ -163,7 +163,7 @@ while (aceso)
         Console.WriteLine("Digite o primeiro número");
         numero1 = int.Parse(Console.ReadLine()!);
 
-        Console.WriteLine("Digite o primeiro número");
+        Console.WriteLine("Digite o segundo número");
         numero2 = int.Parse(Console.ReadLine()!);
         Console.WriteLine($"Resultado = {funcoes.Somar(numero1, numero2)}");
         break;
@@ -172,7 +172,7 @@ while (aceso)
         Console.WriteLine("Digite o primeiro número");
         numero1 = int.Parse(Console.ReadLine()!);
 
-        Console.WriteLine("Digite o primeiro número");
+        Console.WriteLine("Digite o segundo número");
         numero2 = int.Parse(Console.ReadLine()!);
         Console.WriteLine($"Resultado = {funcoes.Subtrair(numero1, numero2)}");
         break;
@@ -181,7 +181,7 @@ while (aceso)
         Console.WriteLine("Digite o primeiro número");
         numero1 = int.Parse(Console.ReadLine()!);
 
-        Console.WriteLine("Digite o primeiro número");
+        Console.WriteLine("Digite o segundo número");
         numero2 = int.Parse(Console.ReadLine()!);
         Console.WriteLine($"Resultado = {funcoes.Multiplicar(numero1, numero2)}");
         break;
@@ -197,6 +197,7 @@ while (aceso)
     
     
 }
+
 
 
 
